@@ -1,7 +1,7 @@
 #Build
-- [[Build with Visual Studio]]
-- [[Build with CodeBlocks]]
-- [[Build with CMake]]
+- [Build with Visual Studio](../Build#visual-studio)
+- [Build with CodeBlocks](../Build#codeblocks)
+- [Build with CMake](../Build#cmake)
 
 
 

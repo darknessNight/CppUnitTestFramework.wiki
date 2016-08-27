@@ -1,0 +1,1 @@
+All what you need to start using CppUnitTestFramework is projects sources or binaries and compiler supports lambda expression and inline class member initializers. If you don't know your compilers meets requirements go to [[List of supported compilers]].
